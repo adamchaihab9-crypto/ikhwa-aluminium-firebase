@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body { font-family: system-ui, "Segoe UI", Tahoma, sans-serif; background: #eef0f1; color: #1d262d; }
+.in { display:block; width:100%; border:1px solid #98a3ab; background:#fff; padding:.5rem; border-radius:2px; }
+.btn { display:inline-block; border:1px solid currentColor; padding:.45rem .8rem; border-radius:2px; font-weight:700; cursor:pointer; }
+.pri { background:#0f5c63; border-color:#0f5c63; color:#fff; }
+.on { background:#1d262d; color:#fff; }
+.box { background:#fff; padding:1rem; border-top:4px solid #1d262d; }
+h2 { font-size:1.6rem; font-weight:800; margin-bottom:1rem; }
