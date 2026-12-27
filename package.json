@@ -1,0 +1,4 @@
+{ "name": "ikhwa-aluminium", "private": true, "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": { "react": "18.3.1", "react-dom": "18.3.1", "firebase": "11.10.0" },
+  "devDependencies": { "vite": "6.3.5", "@vitejs/plugin-react": "4.5.2", "tailwindcss": "4.1.11", "@tailwindcss/vite": "4.1.11" } }
